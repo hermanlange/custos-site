@@ -15,35 +15,70 @@
 
   <main>
     <h1>Privacy policy</h1>
-    <p class="meta">Last updated 11 October 2026</p>
+    <p class="meta">Last updated 5 December 2026</p>
 
-    <p>Custos is a private productivity application with a single user, who also built and runs it. It is not offered to the public and has no sign-up. This policy describes how Custos accesses, uses, stores, shares and deletes data from that user&rsquo;s Google account. It is based on how the software currently works.</p>
+    <p>Custos is a private productivity application. It has a single user, who also built and runs it. It is not offered to the public and has no sign-up. This policy describes how Custos accesses, uses, stores, shares and deletes data from that user&rsquo;s Google account. It is based on how the software currently works. Some features described here are switched off at a given time; the policy describes what each does when it is on.</p>
 
     <h2>Google data Custos accesses</h2>
     <p>Custos requests read-only access. It cannot send, delete, label or otherwise change email, and it cannot create, edit or delete calendar events.</p>
     <ul>
-      <li><strong>Gmail</strong> (<code>gmail.readonly</code>). Custos reads a small number of recent email threads, at most five at a time. It normally reads only threads the owner has marked with a Gmail label for review, and the owner can also run a manual search. For each thread it reads the messages&rsquo; headers (such as subject, sender, recipient and date) and their text. It also checks the account profile to confirm the connection works.</li>
-      <li><strong>Google Calendar</strong> (<code>calendar.readonly</code>, <code>calendar.events.readonly</code>). Custos reads events on the owner&rsquo;s primary calendar for today and tomorrow, when a screen needs them. From each event it keeps only the title, start and end time, all-day and busy/free status, and location. Descriptions, attendees, organisers and meeting links are discarded as soon as they arrive. Custos also reads the calendar&rsquo;s name and time zone.</li>
+      <li><strong>Gmail</strong> (<code>gmail.readonly</code>). Custos reads email threads in these ways:
+        <ul>
+          <li>Threads the owner has marked with a Gmail label for review, at most five at a time.</li>
+          <li>Threads already linked to one of the owner&rsquo;s tasks, at most twenty a run, to see whether there is something new. A new message in such a thread may be read to see whether it shows the task is done.</li>
+          <li>When Custos prepares a brief for a meeting, a search for recent threads with the meeting&rsquo;s other attendees: at most five threads from the past year.</li>
+          <li>Copies of mail from the owner&rsquo;s university account that are forwarded into Gmail (see &ldquo;Parley&rdquo; below).</li>
+          <li>A search the owner types by hand in a developer tool, at most five threads.</li>
+        </ul>
+        For each thread Custos reads the messages&rsquo; headers (such as subject, sender, recipient and date), their text and their labels. Attachments are not read. Custos also checks the account profile to confirm the connection works. Threads the owner has given a private label are never read.
+      </li>
+      <li><strong>Google Calendar</strong> (<code>calendar.readonly</code>, <code>calendar.events.readonly</code>). Custos reads events on the owner&rsquo;s primary calendar:
+        <ul>
+          <li>for today and tomorrow, to show the day and plan the next;</li>
+          <li>from 120 days back to 14 days ahead, to prepare meeting briefs;</li>
+          <li>up to 31 days ahead, to find free time.</li>
+        </ul>
+        For the day&rsquo;s view Custos keeps only each event&rsquo;s title, start and end, all-day and busy/free status. For meeting briefs it also uses the event&rsquo;s place, description, organiser and attendees (names and email addresses). Video-meeting links are not read, though a link written in the description is part of the description. Custos also reads the calendar&rsquo;s name and time zone.
+      </li>
     </ul>
 
     <h2>How Custos uses it</h2>
     <ul>
       <li>To suggest tasks from email. Each suggestion shows a title, a short description and a time estimate. The owner can approve, edit or discard it.</li>
       <li>To show the original email next to a suggestion. That text is fetched from Gmail when it is opened and is not stored.</li>
-      <li>To notice when the owner has replied to an email linked to a task, so Custos can suggest marking the task done.</li>
-      <li>To show the day&rsquo;s schedule, to write a short evening review of the day, and to compare tomorrow&rsquo;s free time with the tasks planned for it.</li>
+      <li>To notice when the owner has replied to, or received a new message in, an email thread linked to a task, so Custos can suggest marking the task done.</li>
+      <li>To prepare a short brief before a meeting: who is coming, what was discussed with them recently, and what to have ready.</li>
+      <li>To show the day&rsquo;s schedule, to write a short evening review of the day, to compare tomorrow&rsquo;s free time with the tasks planned for it, and to find free time.</li>
     </ul>
     <p>Custos uses Google data only for these features. Custos does not use it for advertising, does not sell it, and does not itself use it to train AI models; what MiniMax may do with the data it receives is described below. Custos contains no analytics or tracking.</p>
 
     <h2>What Custos stores, and where</h2>
-    <p>Custos runs on a computer the owner controls. Its database and files are kept there. The app can be reached only from the owner&rsquo;s private network, and only after the owner signs in. Custos adds no encryption of its own to stored data; it relies on the access controls and security of that computer.</p>
+    <p>Since October 2026 Custos runs on a computer the owner controls, at home. Its database and files are kept there. The app can be reached only from the owner&rsquo;s private network, and only after the owner signs in. Custos adds no encryption of its own to stored data; it relies on the access controls and security of that computer.</p>
     <ul>
-      <li><strong>From Gmail</strong>: thread identifiers and links; a short excerpt of up to 512 characters made from the subject and message text, with email addresses, phone numbers and long numbers removed (names and other text are not removed); AI-written task suggestions and their edit history; and, for replies the owner has sent, the redacted subject, the recipient&rsquo;s email domain and a short redacted excerpt. Full email bodies are not stored.</li>
-      <li><strong>From Google Calendar</strong>: titles and times of events, saved as part of the evening review and planning records, along with event identifiers and the generated review text. Event locations are not stored.</li>
+      <li><strong>From Gmail</strong>:
+        <ul>
+          <li>thread identifiers and links;</li>
+          <li>a short excerpt of up to 512 characters made from the subject and message text, with email addresses, phone numbers and long numbers removed (names and other text are not removed);</li>
+          <li>AI-written task suggestions and their edit history;</li>
+          <li>for replies the owner has sent, the redacted subject, the recipient&rsquo;s email domain and a short redacted excerpt;</li>
+          <li>for a suggestion to mark a task done, the redacted subject, a quote of up to 512 characters from the new message, and a one-sentence reason;</li>
+          <li>in a meeting brief, the redacted subject of each email it drew on, with a link to it.</li>
+        </ul>
+        Full email bodies are not stored.
+      </li>
+      <li><strong>From Google Calendar</strong>:
+        <ul>
+          <li>titles and times of events, saved as part of the evening review and planning records;</li>
+          <li>for each meeting brief, the meeting&rsquo;s title, times, place and attendees&rsquo; names and email addresses, together with the brief itself.</li>
+        </ul>
+        Event descriptions are not stored.
+      </li>
       <li><strong>Google sign-in tokens</strong>: stored in a file on the server with restricted file permissions, so Custos can keep its access without asking again.</li>
+      <li><strong>The owner&rsquo;s notes</strong>: Custos writes some notes into the owner&rsquo;s own notes folder, which is kept on the owner&rsquo;s computers and synchronised between them directly, not through a cloud service. These can include the day&rsquo;s task and event titles from the evening review, the owner&rsquo;s own feedback on Custos (with any screenshot the owner attached, which may show email or calendar content, for 14 days), and a log of how university mail was handled (sender, subject and the reason for the decision).</li>
+      <li><strong>Brief trials</strong>: while the owner compares two ways of writing meeting briefs, both versions of each brief are kept as files on the server for the owner to score.</li>
     </ul>
-    <p>Backups of the database and the token file are taken every six hours. On the server they are kept for up to eight weeks. Encrypted copies are kept on a second computer the owner controls for up to twelve weeks. Backups taken by hand or before maintenance can be kept longer, until they are deleted.</p>
-    <p>Until October 2026 Custos ran on hosted services (Fly.io and Neon). They are no longer in use, but they still hold a copy of data from that period, including Google sign-in tokens, as a temporary fallback.</p>
+    <p>Backups of the database and the token file are taken every six hours. On the server they are kept for up to eight weeks, and the backups taken before each software update are kept by number (the latest ten). Encrypted copies are kept on a second computer the owner controls for up to twelve weeks. Backups taken by hand are kept until they are deleted.</p>
+    <p>Until October 2026 Custos ran on hosted services (Fly.io and Neon). They are no longer in use and have not been written to since 11 October 2026, but they still hold a copy of data from that period, including Google sign-in tokens, as a fallback until they are shut down.</p>
     <p>Custos&rsquo;s logs record identifiers, counts and errors rather than email or calendar content, and they stay on the server. The Custos iPhone app does not keep its own copy of email or calendar content.</p>
 
     <h2>Sharing with service providers</h2>
@@ -52,24 +87,38 @@
       <li>
         <strong>MiniMax</strong> (an AI model provider). When Custos&rsquo;s AI features are switched on, it sends MiniMax:
         <ul>
-          <li>the redacted subject and up to about 4,000 characters of redacted text from each email thread it reviews, with the sender&rsquo;s name, the date and the thread&rsquo;s identifiers, to find possible tasks;</li>
-          <li>when a task is suggested, up to 12,000 characters from the last five messages in that thread, with each message&rsquo;s subject, sender and date. <strong>This text is not redacted.</strong> It is used to write the description and estimate the time needed;</li>
-          <li>a suggestion&rsquo;s title, description and estimate, when the owner asks the AI to revise it;</li>
-          <li>titles and times of today&rsquo;s and tomorrow&rsquo;s calendar events, and task titles (some of which come from email), for the evening review. Event titles that look sensitive, for example about health or family, are removed first.</li>
+          <li>the redacted subject and up to about 4,000 characters of redacted text from each email thread it reviews, to find possible tasks. Names known from the email&rsquo;s headers and the owner&rsquo;s profile, and links, are replaced with placeholders; other names are sent as written;</li>
+          <li>when a task is suggested, up to 12,000 characters from the last five messages in that thread, with each message&rsquo;s subject, the sender&rsquo;s email domain and the date. <strong>This text is not redacted.</strong> It is used to write the description and estimate the time needed;</li>
+          <li>a suggestion&rsquo;s title, description and estimate, or the evening review&rsquo;s text, with the owner&rsquo;s instruction, when the owner asks the AI to revise it;</li>
+          <li>titles and times of today&rsquo;s and tomorrow&rsquo;s calendar events, and task titles (some of which come from email), for the evening review and the check of tomorrow&rsquo;s time. Event titles that look sensitive, for example about health or family, are removed first;</li>
+          <li>for a meeting brief: the meeting&rsquo;s title, time and place, its description (up to 1,500 characters), the other attendees&rsquo; names and email addresses, up to five earlier meetings with the same people, and from up to five related email threads the redacted subject, the sender&rsquo;s email domain and an excerpt of up to 600 characters. In these excerpts names and links are sent as written;</li>
+          <li>a new message in a thread linked to a task, to see whether it shows the task done: the redacted subject and up to 4,000 characters of the message&rsquo;s own words, with addresses, phone numbers and long numbers removed. Names and links are currently sent as written; a change to replace them is being made;</li>
+          <li>from the developer search tool, the redacted thread with its senders&rsquo; and recipients&rsquo; email domains, names and links. A change to remove these is being made.</li>
         </ul>
         Custos does not set any data-retention or training preferences with MiniMax, and MiniMax does not document a way to do so. MiniMax&rsquo;s API terms (effective 30 March 2026) allow it to use the content it receives to provide, maintain, develop and improve its services, and to keep it for as long as it considers necessary or the law allows. Custos therefore cannot guarantee that this data is not used to improve MiniMax&rsquo;s AI models.
       </li>
-      <li><strong>MeisterTask</strong> (task manager). After the owner approves a suggestion, Custos creates a task with a title of up to 120 characters and notes of up to 800 characters. These are written by the AI from the email and may describe its content. Custos does not copy the email text, the sender&rsquo;s address or a link to the email into the task.</li>
+      <li>
+        <strong>Parley</strong> (the AI service of the owner&rsquo;s university). Mail from the owner&rsquo;s university account reaches Custos as copies forwarded into Gmail. Custos sends Parley the subject and text of such a message, and nothing else of it, to find possible tasks. It sends no Gmail data from outside the university copies. Before anything is sent:
+        <ul>
+          <li>normally, names and email addresses are replaced with placeholders, and links, phone numbers and long numbers are masked;</li>
+          <li>in a mode that is not yet switched on, an AI model running on the owner&rsquo;s own computer first reads each message and decides whether it is private. Only a message it judges not private is sent, with email addresses replaced, links, phone numbers and long numbers masked, and names as written. A message it judges private, is unsure about, or that matches a fixed rule (for example a sign-in code, a card or account number, or an immigration or employment matter) is not sent to any AI service.</li>
+        </ul>
+      </li>
+      <li><strong>MeisterTask</strong> (task manager). After the owner approves a suggestion, Custos creates a task with a title of up to 120 characters, notes of up to 800 characters, up to three subtasks of up to 120 characters each, and a short comment saying why the task was made. These are written by the AI from the email and may describe its content. Custos does not copy the email text, the sender&rsquo;s address or a link to the email into the task.</li>
       <li><strong>Apple Push Notification service.</strong> Notifications contain only fixed wording and counts, never email or calendar content.</li>
     </ul>
+    <p>When the owner starts working on a task from the iPhone app, Custos can prepare a short text for the owner to paste into an AI chat app of the owner&rsquo;s choice. For a task made from email, it includes Custos&rsquo;s summary of that email (names as written) and the task&rsquo;s notes; from the calendar it includes only the time the owner is free until. Custos sends this to no one: it is placed on the owner&rsquo;s phone, and only the owner can paste it into the chat app.</p>
     <p>Apart from the services named in this policy, no Google data is sent to any AI provider or other third party. Data is not sold, and no person other than the owner can use Custos or read its stored data.</p>
+
+    <h2>Other data sent to MiniMax</h2>
+    <p>Separately from Google data, when the relevant features are on Custos also sends MiniMax things the owner writes or says in the app: notes and tasks the owner captures, the evening journal and notes on the day, sections of the owner&rsquo;s profile, ideas, answers from other AI tools the owner pastes in, the owner&rsquo;s spoken or typed feedback on Custos (with the name of the screen, never a screenshot), and excerpts of the owner&rsquo;s own notes, including class notes, for briefs and task suggestions. The same MiniMax terms apply.</p>
 
     <h2>Retention and deletion</h2>
     <ul>
       <li>Custos keeps stored data until the owner deletes it; there is no automatic expiry. Backups expire on the schedule above.</li>
       <li>Disconnecting Gmail or Google Calendar in Custos deletes its stored sign-in tokens. It does not delete data already stored and does not cancel access on Google&rsquo;s side.</li>
       <li>To cancel Custos&rsquo;s access at any time, remove it on your Google Account&rsquo;s <a href="https://myaccount.google.com/connections">third-party connections page</a>. Custos can then no longer read Gmail or Calendar, and it deletes its stored token the next time Google rejects it.</li>
-      <li>Custos has no in-app control for deleting stored email or calendar data. Because the owner is the only user, the owner deletes it directly from the database and lets the backups expire. Tasks in MeisterTask are deleted in MeisterTask.</li>
+      <li>Custos has no in-app control for deleting stored email or calendar data. Because the owner is the only user, the owner deletes it directly from the database and lets the backups expire. Tasks in MeisterTask are deleted in MeisterTask, and notes in the owner&rsquo;s notes folder are deleted there.</li>
     </ul>
 
     <h2>Changes and contact</h2>
