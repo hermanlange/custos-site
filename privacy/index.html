@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Custos Privacy Policy</title>
-  <meta name="description" content="How Custos accesses, uses, stores, shares and deletes Google user data.">
+  <meta name="description" content="How Custos accesses, uses, stores, shares and deletes Google and WHOOP user data.">
   <meta name="robots" content="noindex">
   <link rel="stylesheet" href="../style.css">
 </head>
@@ -15,9 +15,9 @@
 
   <main>
     <h1>Privacy policy</h1>
-    <p class="meta">Last updated 5 December 2026</p>
+    <p class="meta">Last updated 6 December 2026</p>
 
-    <p>Custos is a private productivity application. It has a single user, who also built and runs it. It is not offered to the public and has no sign-up. This policy describes how Custos accesses, uses, stores, shares and deletes data from that user&rsquo;s Google account. It is based on how the software currently works. Some features described here are switched off at a given time; the policy describes what each does when it is on.</p>
+    <p>Custos is a private productivity application. It has a single user, who also built and runs it. It is not offered to the public and has no sign-up. Custos is built and run by Herman Lange as an individual; there is no company behind it. This policy describes how Custos accesses, uses, stores, shares and deletes data from that user&rsquo;s Google account and, separately, from that user&rsquo;s WHOOP account (see &ldquo;WHOOP data&rdquo; below). It is based on how the software currently works. Some features described here are switched off at a given time; the policy describes what each does when it is on.</p>
 
     <h2>Google data Custos accesses</h2>
     <p>Custos requests read-only access. It cannot send, delete, label or otherwise change email, and it cannot create, edit or delete calendar events.</p>
@@ -121,8 +121,19 @@
       <li>Custos has no in-app control for deleting stored email or calendar data. Because the owner is the only user, the owner deletes it directly from the database and lets the backups expire. Tasks in MeisterTask are deleted in MeisterTask, and notes in the owner&rsquo;s notes folder are deleted there.</li>
     </ul>
 
+    <h2>WHOOP data</h2>
+    <p>Custos can connect to the owner&rsquo;s WHOOP account to show how long the owner slept. This is the only WHOOP account it connects to.</p>
+    <ul>
+      <li><strong>Access.</strong> Custos asks WHOOP for <code>read:sleep</code>, and for <code>offline</code> so it can stay connected without asking again. It does not ask for recovery, heart rate, workouts, body measurements or profile data, and it cannot change anything in the WHOOP account.</li>
+      <li><strong>What it reads.</strong> The owner&rsquo;s sleep records for roughly the past eight days. From these it uses last night&rsquo;s time asleep, WHOOP&rsquo;s estimate of the sleep needed, and whether a night was short.</li>
+      <li><strong>How it is used.</strong> To write one line on the owner&rsquo;s own screen in the morning and in the evening review, for example how long the owner slept against what was needed, and to keep some time free in the next day&rsquo;s plan after a short night. These lines are written by fixed code, not by an AI model.</li>
+      <li><strong>What is stored.</strong> Only the WHOOP sign-in tokens, in a file on the server with restricted file permissions, which may be included in the backups described above. Sleep values are held in memory and are not written to the database, logs, notes or backups. If the owner removes the free time from a plan, Custos records that it was removed, without any sleep value.</li>
+      <li><strong>Sharing.</strong> WHOOP data is not sent to MiniMax, Parley or any other AI provider, to MeisterTask, to the owner&rsquo;s notes, or by email or notification. When Custos asks an AI model to comment on the next day&rsquo;s plan, the model sees only the free time already reduced, never the reason or any sleep figure. WHOOP data is not sold and is not used for advertising or to train AI models.</li>
+      <li><strong>Disconnecting and deletion.</strong> Disconnecting WHOOP in Custos deletes the stored tokens. The owner can also remove Custos&rsquo;s access in the WHOOP account at any time; Custos then stops reading and deletes its token the next time WHOOP refuses it. As no sleep values are stored, there is nothing else to delete.</li>
+    </ul>
+
     <h2>Changes and contact</h2>
-    <p>This policy will be updated when Custos changes how it handles Google data, and the date above will change. Questions can be sent to the support email shown on Custos&rsquo;s Google sign-in screen.</p>
+    <p>This policy will be updated when Custos changes how it handles Google or WHOOP data, and the date above will change. Questions can be sent to the support email shown on Custos&rsquo;s Google sign-in screen.</p>
   </main>
 
   <footer>
